@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "j2DXwz/w9QgRlL7v8JYBvHFHVrKC0tvUa06Fv1IvUx4=",
+  "Source": "Microservice.Catalog",
+  "BasePath": "_content/Microservice.Catalog",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,16 @@
+@baseAdress = http://localhost:5194
+
+GET {{baseAdress}}/api/v1/categories
+Accept: application/json
+
+
+###
+Post {{baseAdress}}/api/v1/categories
+Accept: application/json
+Content-Type:application/json
+{
+    "name":"salam12ddd23"
+}
+###
+GET {{baseAdress}}/api/categories/08de6596-37b2-ca29-b68c-9d8403950000
+Accept: application/json

@@ -1,0 +1,150 @@
+﻿
+
+services:
+  mongo-db-catalog:
+    image: mongo:8.0-rc
+    restart: always
+    container_name: mongodb-catalog
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MongoUser}
+      MONGO_INITDB_ROOT_PASSWORD: ${MongoPassword}
+    ports:
+      - "27040:27017"
+    volumes:
+      - mongo_db_catalog_volume:/data/db
+
+  mongo-db-catalog-ui:
+    image: mongo-express:1.0.2-20-alpine3.19
+    container_name: mongo-db-catalog-ui
+    restart: always
+    ports:
+      - "27041:8081"
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://${MongoUser}:${MongoPassword}@mongo-db-catalog:27017/
+      ME_CONFIG_BASICAUTH: "false"
+    depends_on:
+      - mongo-db-catalog
+
+  redis-db:
+    image: redis:latest
+    restart: always
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
+  redis-ui:
+    image: redis/redisinsight:latest
+    restart: always
+    ports:
+      - "8001:5540"   # 🔥 DÜZGÜN PORT
+    depends_on:
+      - redis-db
+
+
+  mongo-db-discount:
+    image: mongo:8.0-rc
+    restart: always
+    container_name: mongodb-discount
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MongoUser}
+      MONGO_INITDB_ROOT_PASSWORD: ${MongoPassword}
+    ports:
+      - "27042:27017"
+    volumes:
+      - mongo_db_discount_volume:/data/db
+
+  mongo-db-discount-ui:
+    image: mongo-express:1.0.2-20-alpine3.19
+    container_name: mongo-db-discount-ui
+    restart: always
+    ports:
+      - "27043:8081"
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://${MongoUser}:${MongoPassword}@mongo-db-discount:27017/
+      ME_CONFIG_BASICAUTH: "false"
+    depends_on:
+      - mongo-db-discount
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    restart: always
+    container_name: sqlserver
+    user: "root"
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=Salam123@
+      
+    ports:
+      - "1453:1433"
+    volumes:
+      - sqlserver-data:/var/opt/mssql
+  postgres:
+    image: postgres:15
+    container_name: keycloak-postgres
+    restart: always
+    environment:
+      POSTGRES_DB: keycloakdb
+      POSTGRES_USER: keycloak
+      POSTGRES_PASSWORD: keycloakpass
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:24.0.3
+    container_name: keycloak
+    command: start-dev
+    restart: always
+    environment:
+      KC_DB: postgres
+      KC_DB_URL: jdbc:postgresql://postgres:5432/keycloakdb
+      KC_DB_USERNAME: keycloak
+      KC_DB_PASSWORD: keycloakpass
+
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin123
+
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: pgadmin
+    restart: always
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@example.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+    ports:
+      - "5050:80"
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: rabbitmq
+    restart: always
+    ports:
+      - "5672:5672"   # RabbitMQ port
+      - "15672:15672" # Management UI
+    environment:
+      RABBITMQ_DEFAULT_USER: admin
+      RABBITMQ_DEFAULT_PASS: admin123
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+
+
+    
+
+
+
+    
+volumes:
+  mongo_db_catalog_volume:
+  redis_data:
+  mongo_db_discount_volume:
+  sqlserver-data:
+  postgres_data:
+  pgadmin_data:
+  rabbitmq_data:
+  

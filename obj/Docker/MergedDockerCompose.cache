@@ -1,0 +1,229 @@
+name: dockercompose2303335590650169938
+services:
+  keycloak:
+    command:
+      - start-dev
+    container_name: keycloak
+    depends_on:
+      postgres:
+        condition: service_started
+        required: true
+    environment:
+      KC_DB: postgres
+      KC_DB_PASSWORD: keycloakpass
+      KC_DB_URL: jdbc:postgresql://postgres:5432/keycloakdb
+      KC_DB_USERNAME: keycloak
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin123
+    image: quay.io/keycloak/keycloak:24.0.3
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 8080
+        published: "8080"
+        protocol: tcp
+    restart: always
+  mongo-db-catalog:
+    container_name: mongodb-catalog
+    environment:
+      MONGO_INITDB_ROOT_PASSWORD: Pass123
+      MONGO_INITDB_ROOT_USERNAME: User123
+    image: mongo:8.0-rc
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 27017
+        published: "27040"
+        protocol: tcp
+    restart: always
+    volumes:
+      - type: volume
+        source: mongo_db_catalog_volume
+        target: /data/db
+        volume: {}
+  mongo-db-catalog-ui:
+    container_name: mongo-db-catalog-ui
+    depends_on:
+      mongo-db-catalog:
+        condition: service_started
+        required: true
+    environment:
+      ME_CONFIG_BASICAUTH: "false"
+      ME_CONFIG_MONGODB_URL: mongodb://User123:Pass123@mongo-db-catalog:27017/
+    image: mongo-express:1.0.2-20-alpine3.19
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 8081
+        published: "27041"
+        protocol: tcp
+    restart: always
+  mongo-db-discount:
+    container_name: mongodb-discount
+    environment:
+      MONGO_INITDB_ROOT_PASSWORD: Pass123
+      MONGO_INITDB_ROOT_USERNAME: User123
+    image: mongo:8.0-rc
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 27017
+        published: "27042"
+        protocol: tcp
+    restart: always
+    volumes:
+      - type: volume
+        source: mongo_db_discount_volume
+        target: /data/db
+        volume: {}
+  mongo-db-discount-ui:
+    container_name: mongo-db-discount-ui
+    depends_on:
+      mongo-db-discount:
+        condition: service_started
+        required: true
+    environment:
+      ME_CONFIG_BASICAUTH: "false"
+      ME_CONFIG_MONGODB_URL: mongodb://User123:Pass123@mongo-db-discount:27017/
+    image: mongo-express:1.0.2-20-alpine3.19
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 8081
+        published: "27043"
+        protocol: tcp
+    restart: always
+  pgadmin:
+    container_name: pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@example.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+    image: dpage/pgadmin4
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 80
+        published: "5050"
+        protocol: tcp
+    restart: always
+    volumes:
+      - type: volume
+        source: pgadmin_data
+        target: /var/lib/pgadmin
+        volume: {}
+  postgres:
+    container_name: keycloak-postgres
+    environment:
+      POSTGRES_DB: keycloakdb
+      POSTGRES_PASSWORD: keycloakpass
+      POSTGRES_USER: keycloak
+    image: postgres:15
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 5432
+        published: "5432"
+        protocol: tcp
+    restart: always
+    volumes:
+      - type: volume
+        source: postgres_data
+        target: /var/lib/postgresql/data
+        volume: {}
+  rabbitmq:
+    container_name: rabbitmq
+    environment:
+      RABBITMQ_DEFAULT_PASS: admin123
+      RABBITMQ_DEFAULT_USER: admin
+    image: rabbitmq:3-management
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 5672
+        published: "5672"
+        protocol: tcp
+      - mode: ingress
+        target: 15672
+        published: "15672"
+        protocol: tcp
+    restart: always
+    volumes:
+      - type: volume
+        source: rabbitmq_data
+        target: /var/lib/rabbitmq
+        volume: {}
+  redis-db:
+    image: redis:latest
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 6379
+        published: "6379"
+        protocol: tcp
+    restart: always
+    volumes:
+      - type: volume
+        source: redis_data
+        target: /data
+        volume: {}
+  redis-ui:
+    depends_on:
+      redis-db:
+        condition: service_started
+        required: true
+    image: redis/redisinsight:latest
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 5540
+        published: "8001"
+        protocol: tcp
+    restart: always
+  sqlserver:
+    container_name: sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      SA_PASSWORD: Salam123@
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 1433
+        published: "1453"
+        protocol: tcp
+    restart: always
+    user: root
+    volumes:
+      - type: volume
+        source: sqlserver-data
+        target: /var/opt/mssql
+        volume: {}
+networks:
+  default:
+    name: dockercompose2303335590650169938_default
+volumes:
+  mongo_db_catalog_volume:
+    name: dockercompose2303335590650169938_mongo_db_catalog_volume
+  mongo_db_discount_volume:
+    name: dockercompose2303335590650169938_mongo_db_discount_volume
+  pgadmin_data:
+    name: dockercompose2303335590650169938_pgadmin_data
+  postgres_data:
+    name: dockercompose2303335590650169938_postgres_data
+  rabbitmq_data:
+    name: dockercompose2303335590650169938_rabbitmq_data
+  redis_data:
+    name: dockercompose2303335590650169938_redis_data
+  sqlserver-data:
+    name: dockercompose2303335590650169938_sqlserver-data
