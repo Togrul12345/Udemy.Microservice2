@@ -1,0 +1,39 @@
+﻿@page
+@model UdemyMicroservice.Web.Pages.Auth.SignInModel
+@{
+}
+
+<form class="mx-1 mx-md-4" method="post">
+    <div asp-validation-summary="ModelOnly"></div>
+    
+
+    <div class="d-flex flex-row align-items-center mb-4">
+        <i class="fas fa-envelope fa-lg me-3 fa-fw"></i>
+        <div data-mdb-input-init class="form-outline flex-fill mb-0">
+            <input asp-for="SignInViewModel.Email" type="email" id="form3Example3c" class="form-control" />
+            <label asp-for="SignInViewModel.Email" class="form-label" for="form3Example3c">Your Email</label>
+            <span asp-validation-for="SignInViewModel.Email"></span>
+        </div>
+    </div>
+
+    <div class="d-flex flex-row align-items-center mb-4">
+        <i class="fas fa-lock fa-lg me-3 fa-fw"></i>
+        <div data-mdb-input-init class="form-outline flex-fill mb-0">
+            <input asp-for="SignInViewModel.Password" type="password" id="form3Example4c" class="form-control" />
+            <label asp-for="SignInViewModel.Password" class="form-label" for="form3Example4c">Password</label>
+            <span asp-validation-for="SignInViewModel.Password"></span>
+        </div>
+    </div>
+
+   
+
+
+
+    <div class="d-flex justify-content-center mx-4 mb-3 mb-lg-4">
+        <button type="submit" data-mdb-button-init data-mdb-ripple-init class="btn btn-primary btn-lg">Register</button>
+    </div>
+
+</form>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

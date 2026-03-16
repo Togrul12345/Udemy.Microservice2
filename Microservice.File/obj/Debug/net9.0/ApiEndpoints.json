@@ -1,0 +1,52 @@
+[
+  {
+    "ContainingType": "Microservice.File.Features.FileDelete.FileDeleteCommandEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CFileDeleteEndpoint\u003Eb__0_0",
+    "RelativePath": "api/v1/files/",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Microservice.File.Features.FileDelete.FileDeleteCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Files"
+    ]
+  },
+  {
+    "ContainingType": "Microservice.File.Features.FileUpload.FileUploadCommandEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CFileUploadEndpoint\u003Eb__0_0",
+    "RelativePath": "api/v1/files/upload",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Files"
+    ]
+  }
+]

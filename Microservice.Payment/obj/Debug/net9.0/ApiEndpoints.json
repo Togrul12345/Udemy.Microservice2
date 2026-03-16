@@ -1,0 +1,121 @@
+[
+  {
+    "ContainingType": "Microservice.Payment.Features.Payment.Create.CreatePaymentCommandEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CMapCreatePaymentEndpoint\u003Eb__0_0",
+    "RelativePath": "api/v1/payments/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Microservice.Payment.Features.Payment.Create.CreatePaymentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Payments"
+    ]
+  },
+  {
+    "ContainingType": "Microservice.Payment.Features.Payment.GetAllPaymentsByUserId.GetAllPaymentsByUserIdEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CGetAllPaymentsByUserIdEndpointExt\u003Eb__0_0",
+    "RelativePath": "api/v1/payments/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Payments"
+    ]
+  },
+  {
+    "ContainingType": "Microservice.Payment.Features.Payment.GetPaymentStatus.GetPaymentStatusQueryEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CMapGetPaymentStatusEndpoint\u003Eb__0_0",
+    "RelativePath": "api/v1/payments/status/{orderCode}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderCode",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Payments"
+    ]
+  },
+  {
+    "ContainingType": "Microservice.Payment.Features.Payment.Create.CreatePaymentCommandEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CMapCreatePaymentEndpoint\u003Eb__0_0",
+    "RelativePath": "api/v2/payments/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Microservice.Payment.Features.Payment.Create.CreatePaymentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Payments"
+    ]
+  },
+  {
+    "ContainingType": "Microservice.Payment.Features.Payment.GetPaymentStatus.GetPaymentStatusQueryEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CMapGetPaymentStatusEndpoint\u003Eb__0_0",
+    "RelativePath": "api/v2/payments/status/{orderCode}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "orderCode",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Payments"
+    ]
+  }
+]

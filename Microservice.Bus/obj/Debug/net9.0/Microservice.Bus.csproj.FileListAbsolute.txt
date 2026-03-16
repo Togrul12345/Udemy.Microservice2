@@ -1,0 +1,12 @@
+C:\Users\Togrul\source\repos\Microservice.Bus\bin\Debug\net9.0\Microservice.Bus.deps.json
+C:\Users\Togrul\source\repos\Microservice.Bus\bin\Debug\net9.0\Microservice.Bus.dll
+C:\Users\Togrul\source\repos\Microservice.Bus\bin\Debug\net9.0\Microservice.Bus.pdb
+C:\Users\Togrul\source\repos\Microservice.Bus\obj\Debug\net9.0\Microservice.Bus.csproj.AssemblyReference.cache
+C:\Users\Togrul\source\repos\Microservice.Bus\obj\Debug\net9.0\Microservice.Bus.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Togrul\source\repos\Microservice.Bus\obj\Debug\net9.0\Microservice.Bus.AssemblyInfoInputs.cache
+C:\Users\Togrul\source\repos\Microservice.Bus\obj\Debug\net9.0\Microservice.Bus.AssemblyInfo.cs
+C:\Users\Togrul\source\repos\Microservice.Bus\obj\Debug\net9.0\Microservice.Bus.csproj.CoreCompileInputs.cache
+C:\Users\Togrul\source\repos\Microservice.Bus\obj\Debug\net9.0\Microservice.Bus.dll
+C:\Users\Togrul\source\repos\Microservice.Bus\obj\Debug\net9.0\refint\Microservice.Bus.dll
+C:\Users\Togrul\source\repos\Microservice.Bus\obj\Debug\net9.0\Microservice.Bus.pdb
+C:\Users\Togrul\source\repos\Microservice.Bus\obj\Debug\net9.0\ref\Microservice.Bus.dll

@@ -825,8 +825,7 @@
               "RelativeToolTip": "..\\UdemyMicroservice.Web\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-15T17:52:10.317Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T17:52:10.317Z"
             },
             {
               "$type": "Document",
@@ -838,8 +837,7 @@
               "RelativeToolTip": "..\\UdemyMicroservice.Web\\Pages\\Auth\\SignIn.cshtml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T17:34:52.899Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T17:34:52.899Z"
             },
             {
               "$type": "Document",
@@ -851,8 +849,7 @@
               "RelativeToolTip": "..\\UdemyMicroservice.Web\\Pages\\Auth\\SignIn.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-15T17:34:48.576Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T17:34:48.576Z"
             },
             {
               "$type": "Document",
@@ -864,8 +861,7 @@
               "RelativeToolTip": "..\\UdemyMicroservice.Web\\Pages\\Auth\\SignIn\\SignInViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T17:32:28.694Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T17:32:28.694Z"
             },
             {
               "$type": "Document",
@@ -877,8 +873,7 @@
               "RelativeToolTip": "..\\UdemyMicroservice.Web\\Pages\\Auth\\SignUp.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-15T12:31:31.214Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T12:31:31.214Z"
             },
             {
               "$type": "Document",
@@ -915,8 +910,7 @@
               "RelativeToolTip": "..\\UdemyMicroservice.Web\\Pages\\Auth\\SignUp.cshtml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T12:31:36.052Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T12:31:36.052Z"
             },
             {
               "$type": "Document",
@@ -928,8 +922,7 @@
               "RelativeToolTip": "..\\UdemyMicroservice.Web\\ServiceResult.cs",
               "ViewState": "AgIAADsAAAAAAAAAAAAAAEYAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T14:02:29.756Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T14:02:29.756Z"
             },
             {
               "$type": "Document",
@@ -941,8 +934,7 @@
               "RelativeToolTip": "..\\UdemyMicroservice.Web\\Pages\\Auth\\SignUp\\SignUpService.cs",
               "ViewState": "AgIAAEQAAAAAAAAAAAAAAFgAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T13:04:33.347Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T13:04:33.347Z"
             },
             {
               "$type": "Document",
@@ -954,8 +946,7 @@
               "RelativeToolTip": "..\\UdemyMicroservice.Web\\Pages\\Auth\\SignUp\\SignUpViewModel.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T12:32:17.675Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T12:32:17.675Z"
             },
             {
               "$type": "Document",
@@ -967,8 +958,7 @@
               "RelativeToolTip": "..\\UdemyMicroservice.Web\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-15T17:19:09.263Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T17:19:09.263Z"
             },
             {
               "$type": "Document",
@@ -1268,8 +1258,7 @@
               "RelativeToolTip": "..\\Microservice.Payment\\Features\\Payment\\GetPaymentStatus\\GetPaymentStatusQueryHandler.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-14T12:58:57.228Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-14T12:58:57.228Z"
             },
             {
               "$type": "Document",
@@ -1425,8 +1414,7 @@
               "RelativeToolTip": "..\\Microservice.Payment\\Features\\Payment\\Create\\CreatePaymentCommandHandler.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAIBJwBcAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-22T14:27:29.963Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-22T14:27:29.963Z"
             },
             {
               "$type": "Document",

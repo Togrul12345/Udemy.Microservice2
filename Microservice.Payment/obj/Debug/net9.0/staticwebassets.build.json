@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "o61i8xIrYlt8mrCqjn4HNe+p+lyIiOL7CeR9g2q2WB8=",
+  "Source": "Microservice.Payment",
+  "BasePath": "_content/Microservice.Payment",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

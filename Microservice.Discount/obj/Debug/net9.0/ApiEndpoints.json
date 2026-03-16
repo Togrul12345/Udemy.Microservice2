@@ -1,0 +1,52 @@
+[
+  {
+    "ContainingType": "Microservice.Discount.Features.Discounts.Create.CreateDiscountCommandEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CCreateDiscountEndpointExt\u003Eb__0_0",
+    "RelativePath": "api/v1/discounts/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Microservice.Discount.Features.Discounts.Create.CreateDiscountCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Discount"
+    ]
+  },
+  {
+    "ContainingType": "Microservice.Discount.Features.Discounts.GetDiscountByCode.GetDiscountByCodeEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CGetDiscountByCodeEndpointExt\u003Eb__0_0",
+    "RelativePath": "api/v1/discounts/{code:length(10)}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Discount"
+    ]
+  }
+]

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Microservice.Catalog")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38fa656252c9cc1bd6f9d89e125620f9542c6d8b")]
 [assembly: System.Reflection.AssemblyProductAttribute("Microservice.Catalog")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Microservice.Catalog")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

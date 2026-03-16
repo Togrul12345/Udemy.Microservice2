@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "JMoHEr/u5TknMTvAa1IDOjHkdoUbcT+RW8gXpKsw0JQ=",
+  "Source": "Microservice.Discount",
+  "BasePath": "_content/Microservice.Discount",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

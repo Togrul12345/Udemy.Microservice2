@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "6GS+M8vPnBY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Togrul\\source\\repos\\UdemyMicroservice.Web\\UdemyMicroservice.Web.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Togrul\\.nuget\\packages\\duende.identitymodel\\8.0.1\\duende.identitymodel.8.0.1.nupkg.sha512",
+    "C:\\Users\\Togrul\\.nuget\\packages\\microsoft.bcl.memory\\10.0.4\\microsoft.bcl.memory.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

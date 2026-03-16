@@ -1,0 +1,115 @@
+[
+  {
+    "ContainingType": "Microservice.Basket.Features.Basket.ApplyDiscount.ApplyDiscountCommandEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CApplyDiscountCommandEndpointExt\u003Eb__0_0",
+    "RelativePath": "api/v1/Baskets/apply-discount",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Microservice.Basket.Features.Basket.ApplyDiscount.ApplyDiscountCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Basket"
+    ]
+  },
+  {
+    "ContainingType": "Microservice.Basket.Features.Basket.DeleteBasketItem.DeleteBasketItemEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CDeleteBasketItemEndpointItemExt\u003Eb__0_0",
+    "RelativePath": "api/v1/Baskets/item/{Id:guid}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Basket"
+    ]
+  },
+  {
+    "ContainingType": "Microservice.Basket.Features.Basket.AddBasketItem.AddBasketEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CAddBasketItemEndpointExt\u003Eb__0_0",
+    "RelativePath": "api/v1/Baskets/items",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "Microservice.Basket.Features.Basket.AddBasketItem.AddBasketItemCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Basket"
+    ]
+  },
+  {
+    "ContainingType": "Microservice.Basket.Features.Basket.RemoveDiscount.RemoveDiscountCommandEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CRemoveDiscountCommandEndpointExt\u003Eb__0_0",
+    "RelativePath": "api/v1/Baskets/RemoveDiscount",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Basket"
+    ]
+  },
+  {
+    "ContainingType": "Microservice.Basket.Features.Basket.GetBasketItem.GetBasketQueryEndpoint\u002B\u003C\u003Ec",
+    "Method": "\u003CGetBasketItemEndpointExt\u003Eb__0_0",
+    "RelativePath": "api/v1/Baskets/user",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Basket"
+    ]
+  }
+]

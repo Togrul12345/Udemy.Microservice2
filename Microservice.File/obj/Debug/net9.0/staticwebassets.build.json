@@ -1,0 +1,331 @@
+{
+  "Version": 1,
+  "Hash": "bP3ZBTNJhjV+z7kF6+q6NG6uWmO/Qzqihs+EcAcT7Tc=",
+  "Source": "Microservice.File",
+  "BasePath": "_content/Microservice.File",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Microservice.File\\wwwroot",
+      "Source": "Microservice.File",
+      "ContentRoot": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\",
+      "BasePath": "_content/Microservice.File",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\files\\a6650337-b92c-47a6-ad82-73b733aa068e.png",
+      "SourceId": "Microservice.File",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\",
+      "BasePath": "_content/Microservice.File",
+      "RelativePath": "files/a6650337-b92c-47a6-ad82-73b733aa068e#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7ymw34voix",
+      "Integrity": "0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\a6650337-b92c-47a6-ad82-73b733aa068e.png"
+    },
+    {
+      "Identity": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\files\\bc220b53-bd7f-4891-b6c5-026afea4957c.png",
+      "SourceId": "Microservice.File",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\",
+      "BasePath": "_content/Microservice.File",
+      "RelativePath": "files/bc220b53-bd7f-4891-b6c5-026afea4957c#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7ymw34voix",
+      "Integrity": "0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\bc220b53-bd7f-4891-b6c5-026afea4957c.png"
+    },
+    {
+      "Identity": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\files\\f017a0e1-458a-4eae-b282-331ca31b9691.png",
+      "SourceId": "Microservice.File",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\",
+      "BasePath": "_content/Microservice.File",
+      "RelativePath": "files/f017a0e1-458a-4eae-b282-331ca31b9691#[.{fingerprint}]?.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7ymw34voix",
+      "Integrity": "0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\files\\f017a0e1-458a-4eae-b282-331ca31b9691.png"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "files/a6650337-b92c-47a6-ad82-73b733aa068e.7ymw34voix.png",
+      "AssetFile": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\files\\a6650337-b92c-47a6-ad82-73b733aa068e.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "69160"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 07 Mar 2026 18:07:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7ymw34voix"
+        },
+        {
+          "Name": "label",
+          "Value": "files/a6650337-b92c-47a6-ad82-73b733aa068e.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI="
+        }
+      ]
+    },
+    {
+      "Route": "files/a6650337-b92c-47a6-ad82-73b733aa068e.png",
+      "AssetFile": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\files\\a6650337-b92c-47a6-ad82-73b733aa068e.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "69160"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 07 Mar 2026 18:07:39 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI="
+        }
+      ]
+    },
+    {
+      "Route": "files/bc220b53-bd7f-4891-b6c5-026afea4957c.7ymw34voix.png",
+      "AssetFile": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\files\\bc220b53-bd7f-4891-b6c5-026afea4957c.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "69160"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 07 Mar 2026 17:58:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7ymw34voix"
+        },
+        {
+          "Name": "label",
+          "Value": "files/bc220b53-bd7f-4891-b6c5-026afea4957c.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI="
+        }
+      ]
+    },
+    {
+      "Route": "files/bc220b53-bd7f-4891-b6c5-026afea4957c.png",
+      "AssetFile": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\files\\bc220b53-bd7f-4891-b6c5-026afea4957c.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "69160"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 07 Mar 2026 17:58:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI="
+        }
+      ]
+    },
+    {
+      "Route": "files/f017a0e1-458a-4eae-b282-331ca31b9691.7ymw34voix.png",
+      "AssetFile": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\files\\f017a0e1-458a-4eae-b282-331ca31b9691.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "69160"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 07 Mar 2026 13:08:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7ymw34voix"
+        },
+        {
+          "Name": "label",
+          "Value": "files/f017a0e1-458a-4eae-b282-331ca31b9691.png"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI="
+        }
+      ]
+    },
+    {
+      "Route": "files/f017a0e1-458a-4eae-b282-331ca31b9691.png",
+      "AssetFile": "C:\\Users\\Togrul\\source\\repos\\Microservice.File\\wwwroot\\files\\f017a0e1-458a-4eae-b282-331ca31b9691.png",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "69160"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/png"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 07 Mar 2026 13:08:07 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-0WAChSvStpqrQc01gM/qExp/BEOTOpAmFW4nD7H89zI="
+        }
+      ]
+    }
+  ]
+}

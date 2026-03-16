@@ -1,0 +1,12 @@
+C:\Users\Togrul\source\repos\Microservice.Shared\bin\Debug\net8.0\Microservice.Shared.deps.json
+C:\Users\Togrul\source\repos\Microservice.Shared\bin\Debug\net8.0\Microservice.Shared.dll
+C:\Users\Togrul\source\repos\Microservice.Shared\bin\Debug\net8.0\Microservice.Shared.pdb
+C:\Users\Togrul\source\repos\Microservice.Shared\obj\Debug\net8.0\Microservice.Shared.csproj.AssemblyReference.cache
+C:\Users\Togrul\source\repos\Microservice.Shared\obj\Debug\net8.0\Microservice.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Togrul\source\repos\Microservice.Shared\obj\Debug\net8.0\Microservice.Shared.AssemblyInfoInputs.cache
+C:\Users\Togrul\source\repos\Microservice.Shared\obj\Debug\net8.0\Microservice.Shared.AssemblyInfo.cs
+C:\Users\Togrul\source\repos\Microservice.Shared\obj\Debug\net8.0\Microservice.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Togrul\source\repos\Microservice.Shared\obj\Debug\net8.0\Microservice.Shared.dll
+C:\Users\Togrul\source\repos\Microservice.Shared\obj\Debug\net8.0\refint\Microservice.Shared.dll
+C:\Users\Togrul\source\repos\Microservice.Shared\obj\Debug\net8.0\Microservice.Shared.pdb
+C:\Users\Togrul\source\repos\Microservice.Shared\obj\Debug\net8.0\ref\Microservice.Shared.dll
